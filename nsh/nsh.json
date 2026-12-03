@@ -1,0 +1,9 @@
+{
+  "name": "NSH 托盘测试",
+  "id": "dev.local.nsh-tray-badge-demo",
+  "window": {
+    "title": "NSH 托盘测试",
+    "defaultSize": { "width": 340, "height": 140 },
+    "closeOnPress": false
+  }
+}
